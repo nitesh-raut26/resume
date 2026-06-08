@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nitesh Raut — Full Stack AI Engineer</title>
+<style>
+  @page { size: Letter; margin: 0.42in 0.5in; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: Arial, Helvetica, "Liberation Sans", sans-serif;
+    font-size: 9.5pt;
+    line-height: 1.16;
+    color: #1f2429;
+  }
+  a { color: #14406b; text-decoration: none; }
+
+  .name { font-size: 20pt; font-weight: 700; letter-spacing: 0.4px; color: #11314f; line-height: 1; }
+  .headline { font-size: 9.7pt; font-weight: 700; color: #14406b; margin-top: 3px; }
+  .contact { font-size: 8.7pt; color: #33404d; margin-top: 4px; }
+  .sep { color: #9aa6b2; padding: 0 4px; }
+
+  .section { margin-top: 6px; }
+  h2 {
+    font-size: 10pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.7px;
+    color: #11314f; border-bottom: 1.3px solid #11314f; padding-bottom: 1.5px; margin-bottom: 3.5px;
+  }
+  p.summary { text-align: justify; }
+
+  .skills div { margin-bottom: 1.5px; }
+  .skills b { color: #11314f; }
+
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; margin-top: 2px; }
+  .role { font-size: 10.2pt; font-weight: 700; color: #16202b; }
+  .company { font-weight: 700; color: #14406b; }
+  .meta { font-size: 8.6pt; color: #55606b; font-weight: 700; white-space: nowrap; }
+  .proj-line { font-size: 9.3pt; font-weight: 700; color: #2a3540; margin: 2.5px 0 1px; }
+  .proj-line .tech { font-weight: 400; color: #55606b; font-style: italic; }
+
+  ul { list-style: none; }
+  li { position: relative; padding-left: 11px; margin-bottom: 1.7px; text-align: justify; }
+  li::before { content: ""; position: absolute; left: 1px; top: 5px; width: 3.5px; height: 3.5px; background: #14406b; border-radius: 50%; }
+  li b { color: #16202b; }
+  .tech { color: #55606b; font-style: italic; }
+
+  .edu-line { display: flex; justify-content: space-between; align-items: baseline; }
+</style>
+</head>
+<body>
+
+  <div class="name">NITESH RAUT</div>
+  <div class="headline">Full Stack AI Engineer &nbsp;|&nbsp; React · TypeScript · Python/FastAPI · Node.js · LLM/RAG · ML &nbsp;|&nbsp; Enterprise SaaS &amp; AI Products</div>
+  <div class="contact">
+    rautn211@gmail.com<span class="sep">|</span>+91-9315476985<span class="sep">|</span>India · Open to Remote &amp; Relocation<br>
+    <a href="https://linkedin.com/in/nitesh-raut-70aa321aa">linkedin.com/in/nitesh-raut-70aa321aa</a><span class="sep">|</span><a href="https://github.com/nitesh-raut26">github.com/nitesh-raut26</a><span class="sep">|</span><a href="https://praxivo.in">praxivo.in</a>
+  </div>
+
+  <div class="section">
+    <h2>Summary</h2>
+    <p class="summary">Full Stack AI Engineer with 3+ years shipping production AI and enterprise SaaS — from <b>React 19 + TypeScript</b> frontends through <b>Python/FastAPI, Node.js and Java/Spring Boot</b> backends, with <b>LLM/RAG</b>, machine learning (XGBoost, FAISS, NLP) and Azure cloud. Architected an enterprise AI operations console at Teleperformance and independently build <b>Praxivo</b>, an AI product studio running <b>4 live products</b> across FinTech, PropTech, consumer and gaming.</p>
+  </div>
+
+  <div class="section skills">
+    <h2>Technical Skills</h2>
+    <div><b>Languages:</b> TypeScript, JavaScript, Python, Java, SQL, C++</div>
+    <div><b>AI / ML:</b> LLM Integration, RAG, Prompt Engineering, Vector Search (FAISS), Embeddings, XGBoost, scikit-learn, NLP, OpenAI APIs</div>
+    <div><b>Frontend:</b> React 19, Next.js, Redux Toolkit, Context API, React Native / Expo, Tailwind CSS</div>
+    <div><b>Backend:</b> FastAPI, Node.js, Express, Spring Boot, REST APIs, Microservices, WebSockets</div>
+    <div><b>Cloud / Data / Security:</b> Azure AD · MSAL, Azure Storage, AWS, Vercel, Docker, CI/CD (GitHub Actions), PostgreSQL · PostGIS, MongoDB, Redis, OAuth2 / OIDC, RBAC</div>
+  </div>
+
+  <div class="section">
+    <h2>Experience</h2>
+
+    <div class="job-head">
+      <div><span class="role">Software Engineer</span> — <span class="company">Teleperformance</span></div>
+      <div class="meta">2023 – Present &nbsp;·&nbsp; India / Remote</div>
+    </div>
+    <div class="proj-line">TP FAB ASSIST — Enterprise AI Operations Console <span class="tech">(React 19, TypeScript, MSAL, Azure, Microservices)</span></div>
+    <ul>
+      <li>Engineered a multi-modal <b>AI utility console</b> — text, document, and <b>real-time audio transcription</b> with language detection — streaming incremental result cards that accelerated agent task completion by ~<b>35–40%</b>.</li>
+      <li>Implemented <b>Azure AD B2B authentication (MSAL)</b> with silent SSO and a custom browser-fingerprint <b>Session Guardian</b> that blocks session hijacking, plus a queued <b>401 token-refresh-and-replay</b> that eliminates auth-expiry request failures.</li>
+      <li>Architected the <b>React 19 + TypeScript SPA</b> over <b>7+ backend microservices</b> via a centralized Axios interceptor layer, enforcing <b>zero-trust RBAC</b> on every route, component, and API call.</li>
+      <li>Built an AI <b>Knowledge Base</b> (bulk Azure Storage SAS uploads + document Q&amp;A) and <b>CI/CD</b> on GitHub Actions (ESLint, strict TypeScript, Vitest) gating every PR.</li>
+    </ul>
+    <div class="proj-line">TP Client — Enterprise CRM &amp; Case Management Platform</div>
+    <ul>
+      <li>Delivered large-scale <b>case-management</b> workflows, <b>Quick Classifier</b> shortcuts, and a <b>Preferred Agents</b> module for high-volume contact-center teams, with performance-tuned, data-heavy views.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Praxivo — Independent AI Product Studio &nbsp;·&nbsp; praxivo.in</h2>
+    <div class="job-head">
+      <div><span class="role">Founder &amp; Full-Stack AI Engineer</span> — design, build &amp; deploy production AI products end-to-end (frontend, APIs, ML, mobile, CI/CD)</div>
+      <div class="meta">2024 – Present</div>
+    </div>
+    <ul>
+      <li><b>StockVision</b> <span class="tech">(FinTech)</span> — AI multi-broker stock-research terminal for Indian retail investors: <b>RAG</b> research copilot with explainable conviction scoring, DCF valuation builder, and equity screener. <span class="tech">FastAPI · React · PostgreSQL · Redis · LLM/RAG.</span></li>
+      <li><b>LandAI</b> <span class="tech">(PropTech)</span> — urban-growth intelligence across <b>116 cities / 25 states</b>: XGBoost land-price model with <b>SHAP explainability</b>, FAISS twin-city matching, and an NLP infrastructure-signal parser. <span class="tech">FastAPI · XGBoost · PostGIS · FAISS · React.</span></li>
+      <li>Architected a <b>4-engine analytics backend</b> — a computer-vision urban-growth raster pipeline, a PostGIS/GeoJSON spatial engine, and logistic S-curve + CAGR forecasts with confidence bands — shipped <b>transparency-first</b>, with every datapoint classified and provenance-tagged.</li>
+      <li><b>MantraAI</b> <span class="tech">(Consumer · live at mantraai.in)</span> — Hindu devotional platform on <b>web + native mobile</b> (Chalisa, aarti, Gita, Panchang, japa counter) in Hindi &amp; English. <span class="tech">Node.js · React · MongoDB · React Native/Expo.</span></li>
+      <li><b>StockStump</b> <span class="tech">(Fantasy Sports)</span> — <b>real-time</b> IPL trading game where player share-prices move with live match stats; portfolios and a global leaderboard. <span class="tech">Spring Boot · Java 17 · PostgreSQL · Redis · React.</span></li>
+      <li>Engineered the <b>real-time pricing engine</b> (Spring Boot + Redis) that recomputes player share valuations from live match statistics, powering a ₹10,000 virtual portfolio, live gainer/loser feeds, and a referral-reward growth loop.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Education</h2>
+    <div class="edu-line">
+      <div><b>National Institute of Technology (NIT), Mizoram</b> — B.Tech, Computer Science &amp; Engineering</div>
+      <div class="meta">2019 – 2023 &nbsp;·&nbsp; CGPA 7.99/10 · Top 15%</div>
+    </div>
+  </div>
+
+</body>
+</html>
