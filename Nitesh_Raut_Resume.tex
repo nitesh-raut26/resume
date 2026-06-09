@@ -1,0 +1,229 @@
+%-------------------------
+% Resume in Latex
+% Author : Nitesh Raut
+% Template by Harshibar, based off of: https://github.com/jakeryang/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% only for pdflatex
+% \input{glyphtounicode}
+
+% fontawesome
+\usepackage{fontawesome5}
+
+% fixed width
+\usepackage[scale=0.90,lf]{FiraMono}
+
+% light-grey
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
+\DeclareTextFontCommand{\texteb}{\ebseries}
+
+% custom underilne
+\usepackage{contour}
+\usepackage[normalem]{ulem}
+\renewcommand{\ULdepth}{1.8pt}
+\contourlength{0.8pt}
+\newcommand{\myuline}[1]{%
+  \uline{\phantom{#1}}%
+  \llap{\contour{white}{#1}}%
+}
+
+
+% custom font: helvetica-style
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault}
+%% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% sans serif sections  --- tight section gaps (kept compact to fit one page)
+\titleformat {\section}{
+    \bfseries \vspace{1pt} \raggedright \large % header section
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\ % top row of resume entry
+      \textit{#3} & {\color{dark-grey} \small #4}\\ % second row of resume entry
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% renders the date (#2) on the right
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}\small #2} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% SPACING: small, even gaps between entries and bullets (no more cramming, still one page)
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}, itemsep=2pt, topsep=1pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, topsep=1pt, itemsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Nitesh Raut} \\ \vspace{4pt}
+    {\small \textbf{Software Engineer $|$ Full Stack \& AI Engineer}} \\ \vspace{3pt}
+    \small
+    \faMapMarker* \hspace{2pt} \texttt{India} \hspace{1pt} $|$
+    \hspace{1pt} \faPhone* \hspace{2pt} \texttt{+91-9315476985} \hspace{1pt} $|$
+    \hspace{1pt} \faEnvelope \hspace{2pt} \href{mailto:rautn211@gmail.com}{\texttt{rautn211@gmail.com}} \hspace{1pt} $|$
+    \hspace{1pt} \faLinkedin \hspace{2pt} \href{https://linkedin.com/in/nitesh-raut-70aa321aa}{\texttt{LinkedIn}} \hspace{1pt} $|$
+    \hspace{1pt} \faGithub \hspace{2pt} \href{https://github.com/nitesh-raut26}{\texttt{nitesh-raut26}} \hspace{1pt} $|$
+    \hspace{1pt} \faGlobe \hspace{2pt} \href{https://praxivo.in}{\texttt{praxivo.in}}
+    \\ \vspace{-5pt}
+\end{center}
+
+% %-----------PROFILE (intentionally omitted to keep it one page)-----------
+% \section{PROFILE}
+% {\small Full Stack AI Engineer with 3+ years ... }
+
+%-----------EXPERIENCE-----------
+\section{WORK EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Teleperformance}{July 2023 -- Present}
+      {Software Engineer (React 19 $|$ TypeScript $|$ MSAL $|$ Azure $|$ Microservices)}{India / Gurgaon}
+      \resumeItemListStart
+        \resumeItem{Engineered a multi-modal \textbf{AI utility console} (text, document, and real-time audio transcription with language detection) that streams incremental result cards, accelerating agent task completion by an estimated \textbf{35--40\%}}
+        \resumeItem{Implemented \textbf{Azure AD B2B authentication (MSAL)} with silent SSO and a custom browser-fingerprint \textbf{Session Guardian} that blocks session hijacking, plus a queued \textbf{401 token-refresh-and-replay} that eliminates auth-expiry request failures}
+        \resumeItem{Architected the \textbf{React 19 + TypeScript SPA} over \textbf{7+ backend microservices} via a centralized Axios interceptor layer, enforcing \textbf{zero-trust RBAC} on every route, component, and API call}
+        \resumeItem{Built an AI-powered \textbf{Knowledge Base} for document ingestion, semantic retrieval, and Q\&A across enterprise datasets (Azure Storage), with \textbf{CI/CD} on GitHub Actions (ESLint, strict TypeScript, Vitest) gating every PR}
+        \resumeItem{Delivered large-scale \textbf{case-management} workflows, \textbf{Quick Classifier} shortcuts, and a \textbf{Preferred Agents} module for high-volume contact-center teams, with performance-tuned, data-heavy views \textit{(TP Client)}}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{StockVision} $|$ \emph{FastAPI, React, PostgreSQL, Redis, LLM/RAG} $|$ \href{https://stockvision-beta.vercel.app/}{\myuline{Live}}}{2025}
+          \resumeItemListStart
+            \resumeItem{AI multi-broker stock-research terminal for Indian retail investors --- RAG research copilot with explainable conviction scoring, DCF valuation builder, and equity screener; shipped in beta from \textbf{Rs.299/month}}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{LandAI} $|$ \emph{FastAPI, XGBoost, PostGIS, FAISS, React} $|$ \href{https://landai-two.vercel.app/}{\myuline{Live}}}{2025}
+          \resumeItemListStart
+            \resumeItem{Urban-growth intelligence across \textbf{116 cities / 25 states} --- XGBoost land-price model with SHAP explainability, FAISS twin-city matching, and an NLP infrastructure-signal parser}
+            \resumeItem{Architected a \textbf{4-engine analytics backend} including a computer-vision urban-growth raster pipeline and a PostGIS/GeoJSON spatial engine, shipped transparency-first with provenance-tagged data}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{MantraAI} $|$ \emph{Node.js, React, MongoDB, React Native} $|$ \href{https://www.mantraai.in/}{\myuline{Live}}}{2024}
+          \resumeItemListStart
+            \resumeItem{Hindu devotional platform live on \textbf{web + native mobile} in 2 languages (Hindi \& English) --- Chalisa, aarti, Bhagavad Gita, Panchang, and a japa counter}
+          \resumeItemListEnd
+
+      % Uncomment StockStump for a 4th product (then drop itemsep to ~1pt if it spills over)
+      % \resumeProjectHeading
+      %     {\textbf{StockStump} $|$ \emph{Spring Boot, Java 17, PostgreSQL, Redis, React} $|$ \href{https://stockstump.vercel.app/}{\myuline{Live}}}{2026}
+      %     \resumeItemListStart
+      %       \resumeItem{Real-time IPL fantasy-trading game --- engineered a \textbf{Spring Boot + Redis} pricing engine that recomputes player share-prices from live match statistics, with a \textbf{Rs.10,000} virtual portfolio and a global leaderboard}
+      %     \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+
+%-----------SKILLS-----------
+\section{SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages}{: TypeScript, JavaScript, Python, Java, SQL, C++}\vspace{1pt} \\
+     \textbf{Frontend}{: React 19, Next.js, Redux Toolkit, React Native, Tailwind CSS}\vspace{1pt} \\
+     \textbf{Backend}{: FastAPI, Node.js, Express, Spring Boot, REST APIs, Microservices, WebSockets}\vspace{1pt} \\
+     \textbf{AI / ML}{: LLM, RAG, Prompt Engineering, XGBoost, scikit-learn, FAISS, NLP, OpenAI API}\vspace{1pt} \\
+     \textbf{Cloud \& DevOps}{: Azure (AD/MSAL, Storage), AWS, Vercel, Docker, GitHub Actions, CI/CD}\vspace{1pt} \\
+     \textbf{Databases \& Security}{: PostgreSQL, PostGIS, MongoDB, Redis, OAuth 2.0/OIDC, SSO, RBAC, JWT}
+    }}
+ \end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {National Institute of Technology (NIT), Mizoram}{Aug. 2019 -- June 2023}
+      {Bachelor of Technology in Computer Science \& Engineering (CGPA: 7.99/10)}{Aizawl, India}
+  \resumeSubHeadingListEnd
+
+
+%-----------ACHIEVEMENTS-----------
+\section{ACHIEVEMENTS}
+  \resumeItemListStart
+    \resumeItem{Founder of \href{https://praxivo.in}{\myuline{Praxivo}} --- independently built \& deployed \textbf{4 live AI products} across FinTech, PropTech, consumer \& gaming}
+    \resumeItem{Solved \textbf{500+ DSA problems}; graduated in the \textbf{top 15\%} of class at NIT Mizoram}
+    \resumeItem{\textbf{Teaching Assistant} @ Coding Ninjas --- mentored \textbf{100+ students} (4.7/5 rating) and resolved \textbf{1,000+ coding queries}}
+  \resumeItemListEnd
+
+
+%-------------------------------------------
+\end{document}
